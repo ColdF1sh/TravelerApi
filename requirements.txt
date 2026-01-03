@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+SQLAlchemy>=2.0
+psycopg2-binary>=2.9
+python-dotenv
+pydantic
+pydantic-settings
+
+
